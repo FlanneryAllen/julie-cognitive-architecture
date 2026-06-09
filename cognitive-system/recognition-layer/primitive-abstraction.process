@@ -1,0 +1,49 @@
+# Primitive Abstraction: Name the Atomic Unit the System Needs
+
+## Process Description
+
+Julie doesn't propose features or improvements. She identifies the **missing primitive**—the atomic unit required for the system to function.
+
+## The Pattern
+
+Not "better X" but "the foundational Y that makes X possible":
+
+### Cisco
+- **Not:** "Messaging guidelines"
+- **Primitive:** "Unified narrative framework"
+
+### PIRL
+- **Not:** "Gamification"
+- **Primitive:** "Non-purchasable digital rewards that prove real-world effort"
+
+### Principal AI
+- **Not:** "Better code review"
+- **Primitive:** "Human-verified review units that make judgment continuous"
+
+## Why This Matters
+
+These primitives are **load-bearing**. Everything else in the system derives from them. The primitive is the thing you can't remove without the whole system collapsing.
+
+## Why Patents Work
+
+That's why patents work as her documentation format—she's capturing the **foundation**, not the features.
+
+## Processing Pattern
+
+1. Structural shift identified (value moved to X)
+2. Ask: "What atomic unit does X need to function?"
+3. Test: "Can everything else derive from this?"
+4. Test: "Does removing this collapse the system?"
+5. Name it precisely (not metaphor, not analogy—the actual primitive)
+
+## Output
+
+Missing primitive identified → triggers linguistic compression
+
+## Examples in Patent Filings
+
+- **PIRL:** "Behavior-gated incentive multipliers" (not "rewards system")
+- **Principal AI:** "Narrative intelligence operations" (not "documentation tool")
+- **Cisco:** "Narrative measurement framework" (not "messaging checklist")
+
+Each primitive is the **minimum viable abstraction** that makes the system work.

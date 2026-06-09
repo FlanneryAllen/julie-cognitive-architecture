@@ -1,0 +1,51 @@
+# Prototype as Thinking: Build While Thinking, Not After
+
+## Process Description
+
+Julie doesn't think, then build. **Building IS her thinking process.**
+
+## Evidence
+
+From April 2026 notes:
+> "I spent the day trying to make different Visuals. None of them nailed it, they all got close... so I have to use my Julie brain and try and make them be what I want."
+
+## Proof Points
+
+### Story Signal (July 2025)
+Full narrative intelligence platform built in Claude Artifacts while conceptualizing the operations.
+
+### ClaimValidator (March 2026)
+275 lines of TypeScript, working truth-grounding engine, built in **3 hours**.
+
+### Matter Meter (July 2025)
+Strategic decision framework as interactive tool the **same week** she articulated the concept.
+
+## Contrast with Typical Process
+
+- **Most people:** Idea → Spec → Design → Prototype (months)
+- **Julie:** Idea ↔ Prototype ↔ Refinement (simultaneous, circular)
+
+## The Mechanism
+
+The prototype **validates** the concept while the concept **guides** the prototype. Circular, not linear.
+
+## Processing Pattern
+
+1. Formalized operations defined
+2. Start building immediately (hours, not weeks)
+3. Prototype reveals gaps in formalization
+4. Update formalization based on prototype behavior
+5. Prototype + formalization converge to working system
+6. Ship working code
+
+## Output
+
+Working prototype → enables lossless translation
+
+## Why This Is Fast
+
+Most people spend weeks/months in "thinking" phase. Julie collapses thinking and building into one operation. The prototype is the thought, made concrete.
+
+## Key Insight
+
+You can't fully formalize a system until you try to build it. You can't build effectively without some formalization. Doing both simultaneously is the only way to move fast **and** get it right.

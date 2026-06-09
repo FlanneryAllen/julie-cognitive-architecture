@@ -1,0 +1,33 @@
+# Interview Protocol: Extract Mental Models Through Conversation
+
+## Process Description
+
+Julie doesn't read documentation or study domains linearly. She interviews the people who built the system and extracts their tacit knowledge through targeted questions.
+
+## Evidence
+
+From Esri interview (May 21, 2026):
+> "I love interviewing inventors and like the thinkers of the company. Because I was super friendly and I can ask them questions and it gets my mind thinking. And I ended up started innovating."
+
+## The Mechanism
+
+The interviews aren't information gathering—they're **pattern matching** against existing structures already in her head.
+
+When a Cisco inventor explains AI collaboration systems, her brain recognizes:
+> "That's the same topology as spatial awareness from 2019. These converge at location-aware AI services."
+
+## Key Insight
+
+The questions unlock their mental models. Her brain treats the answers as **architectural traces** of how the system actually works, not just descriptions of features.
+
+## Processing Pattern
+
+1. Identify domain expert
+2. Ask targeted questions about system architecture
+3. Map their answers against existing patterns in memory graph
+4. Recognize convergence points
+5. Extract the mental model (not just the facts)
+
+## Output
+
+Mental model of how the system works → feeds into convergence detection

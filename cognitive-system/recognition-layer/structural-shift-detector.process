@@ -1,0 +1,42 @@
+# Structural Shift Detection: Detect When Value Creation Relocates
+
+## Process Description
+
+Julie sees **phase transitions**, not problems. She identifies when the structure of work changed and the tools didn't follow.
+
+## Evidence
+
+From May 2026 braindump:
+> "the place where humans add value has structurally moved, and no one has built the tool for where it moved to."
+
+## The Pattern
+
+She identifies **what broke at the structural level**, not the surface level:
+
+### Cisco (2022-2023)
+- **Surface:** "We need better AI messaging"
+- **Structural:** AI wasn't just new tech—it was a narrative coherence crisis. 20 BUs messaging AI differently created systematic drift.
+
+### PIRL (2025)
+- **Surface:** "Kids don't want to exercise"
+- **Structural:** Kids didn't lack motivation—the incentive architecture for real-world effort didn't exist in digital form.
+
+### Principal AI (2025)
+- **Surface:** "Code review is slow"
+- **Structural:** Code review didn't slow down—authorship and accountability decoupled when agents started writing code.
+
+## Processing Pattern
+
+1. Observe problem (surface symptom)
+2. Ask: "What changed in the structure of how work gets done?"
+3. Identify the gap: "Value creation moved to [X] but tools still optimize for [Y]"
+4. Name the phase transition
+5. Validate: Does this explain multiple observed symptoms?
+
+## Output
+
+Structural shift identified → triggers primitive abstraction
+
+## Key Insight
+
+Phase transitions create infrastructure opportunities. The old tools don't just need improvement—they're solving the wrong problem.
